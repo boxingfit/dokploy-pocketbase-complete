@@ -1,0 +1,2 @@
+# Ce fichier permet à Git de tracker ce dossier
+# Place tes hooks PocketBase ici (.pb.js ou .pb.go)
